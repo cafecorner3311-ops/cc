@@ -1,0 +1,30 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isStaff() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/staff/$(request.auth.uid))
+        && get(/databases/$(database)/documents/staff/$(request.auth.uid)).data.active == true;
+    }
+
+    match /staff/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow write: if false; // Create staff records manually in Firebase Console.
+    }
+
+    match /orders/{orderId} {
+      // Public QR ordering: customer can create a valid order, but cannot read/edit/delete it.
+      allow create: if request.resource.data.keys().hasAll(
+          ['table','customer','items','total','payment','status','source','createdAtMs'])
+        && request.resource.data.table in ['1','2','3','4','5','Takeaway']
+        && request.resource.data.payment in ['Cash','PhonePe']
+        && request.resource.data.status == 'new'
+        && request.resource.data.source == 'QR'
+        && request.resource.data.total is number
+        && request.resource.data.total > 0
+        && request.resource.data.items is list
+        && request.resource.data.items.size() > 0;
+      allow read, update, delete: if isStaff();
+    }
+  }
+}

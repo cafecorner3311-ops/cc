@@ -1,0 +1,806 @@
+[
+  [
+    "Non-Veg Starters",
+    "Chicken 65",
+    129,
+    189
+  ],
+  [
+    "Non-Veg Starters",
+    "Chicken Manchurian",
+    139,
+    199
+  ],
+  [
+    "Non-Veg Starters",
+    "Chicken Chilly",
+    139,
+    199
+  ],
+  [
+    "Non-Veg Starters",
+    "Chicken Lollypop",
+    129,
+    229
+  ],
+  [
+    "Non-Veg Starters",
+    "Pepper Chicken",
+    149,
+    219
+  ],
+  [
+    "Non-Veg Starters",
+    "Chicken 555 / Chicken Special",
+    149,
+    219
+  ],
+  [
+    "Non-Veg Starters",
+    "Dragon Chicken",
+    159,
+    229
+  ],
+  [
+    "Non-Veg Starters",
+    "Chicken Majestic",
+    149,
+    219
+  ],
+  [
+    "Non-Veg Starters",
+    "Lemon Chicken",
+    149,
+    219
+  ],
+  [
+    "Non-Veg Starters",
+    "Crispy Chicken",
+    139,
+    199
+  ],
+  [
+    "Non-Veg Starters",
+    "Honey Chicken",
+    159,
+    229
+  ],
+  [
+    "Veg Starters",
+    "Paneer 65 / Paneer Special",
+    129,
+    189
+  ],
+  [
+    "Veg Starters",
+    "Paneer Manchurian",
+    139,
+    199
+  ],
+  [
+    "Veg Starters",
+    "Paneer Chilly",
+    139,
+    199
+  ],
+  [
+    "Veg Starters",
+    "Baby Corn 65 / Baby Corn Special",
+    119,
+    179
+  ],
+  [
+    "Veg Starters",
+    "Baby Corn Chilly",
+    129,
+    189
+  ],
+  [
+    "Veg Starters",
+    "Baby Corn Manchurian",
+    129,
+    189
+  ],
+  [
+    "Rice",
+    "Veg Fried Rice",
+    59,
+    109
+  ],
+  [
+    "Rice",
+    "Egg Fried Rice",
+    69,
+    119
+  ],
+  [
+    "Rice",
+    "Gobi Fried Rice",
+    69,
+    119
+  ],
+  [
+    "Rice",
+    "Zeera Rice",
+    79,
+    129
+  ],
+  [
+    "Rice",
+    "Chicken Fried Rice",
+    79,
+    129
+  ],
+  [
+    "Rice",
+    "Sewzan Fried Rice",
+    99,
+    149
+  ],
+  [
+    "Noodles",
+    "Veg Noodles",
+    59,
+    109
+  ],
+  [
+    "Noodles",
+    "Egg Noodles",
+    69,
+    119
+  ],
+  [
+    "Noodles",
+    "Gobi Noodles",
+    69,
+    119
+  ],
+  [
+    "Noodles",
+    "Chicken Noodles",
+    79,
+    129
+  ],
+  [
+    "Noodles",
+    "Sewzan Noodles",
+    99,
+    149
+  ],
+  [
+    "Gobi",
+    "Gobi Manchurian",
+    49,
+    89
+  ],
+  [
+    "Gobi",
+    "Gobi Chilly",
+    49,
+    89
+  ],
+  [
+    "Gobi",
+    "Gobi 65",
+    49,
+    89
+  ],
+  [
+    "Hot Beverages",
+    "Coffee",
+    20,
+    null
+  ],
+  [
+    "Hot Beverages",
+    "Caramel Coffee",
+    30,
+    null
+  ],
+  [
+    "Hot Beverages",
+    "Green Tea",
+    20,
+    null
+  ],
+  [
+    "Hot Beverages",
+    "Black Coffee",
+    20,
+    null
+  ],
+  [
+    "Hot Beverages",
+    "Boost",
+    20,
+    null
+  ],
+  [
+    "Hot Beverages",
+    "Horlicks",
+    20,
+    null
+  ],
+  [
+    "Cold Beverages",
+    "Cold Coffee",
+    79,
+    null
+  ],
+  [
+    "Cold Beverages",
+    "Chocolate Cold Coffee",
+    99,
+    null
+  ],
+  [
+    "Fresh Juices",
+    "Pineapple Juice",
+    59,
+    null
+  ],
+  [
+    "Fresh Juices",
+    "Watermelon Juice",
+    59,
+    null
+  ],
+  [
+    "Fresh Juices",
+    "Pomegranate Juice",
+    69,
+    null
+  ],
+  [
+    "Fresh Juices",
+    "Banana Juice",
+    59,
+    null
+  ],
+  [
+    "Fresh Juices",
+    "Apple Juice",
+    69,
+    null
+  ],
+  [
+    "Mojitos",
+    "Mint Mojito",
+    59,
+    null
+  ],
+  [
+    "Mojitos",
+    "Pineapple Mojito",
+    79,
+    null
+  ],
+  [
+    "Mojitos",
+    "Blue Curaco Mojito",
+    79,
+    null
+  ],
+  [
+    "Mojitos",
+    "Strawberry Mojito",
+    79,
+    null
+  ],
+  [
+    "Mojitos",
+    "Green Apple Mojito",
+    79,
+    null
+  ],
+  [
+    "Mojitos",
+    "Grape Mojito",
+    79,
+    null
+  ],
+  [
+    "Mojitos",
+    "Litchi Mojito",
+    79,
+    null
+  ],
+  [
+    "Mojitos",
+    "Kiwi Mojito",
+    79,
+    null
+  ],
+  [
+    "Mojitos",
+    "Black Current Mojito",
+    89,
+    null
+  ],
+  [
+    "Mojitos",
+    "Blue berry Mojito",
+    99,
+    null
+  ],
+  [
+    "Milkshakes",
+    "Vanilla Shake",
+    69,
+    null
+  ],
+  [
+    "Milkshakes",
+    "Oreo Shake",
+    99,
+    null
+  ],
+  [
+    "Milkshakes",
+    "Dark Fantasy Shake",
+    99,
+    null
+  ],
+  [
+    "Milkshakes",
+    "Strawberry Shake",
+    99,
+    null
+  ],
+  [
+    "Milkshakes",
+    "Pista Shake",
+    99,
+    null
+  ],
+  [
+    "Milkshakes",
+    "Black Currant Shake",
+    99,
+    null
+  ],
+  [
+    "Milkshakes",
+    "Chocolate Shake",
+    99,
+    null
+  ],
+  [
+    "Milkshakes",
+    "Butterscotch Shake",
+    119,
+    null
+  ],
+  [
+    "Milkshakes",
+    "Dates Shake",
+    119,
+    null
+  ],
+  [
+    "Milkshakes",
+    "Kit Kat Shake",
+    129,
+    null
+  ],
+  [
+    "Ice Cream",
+    "Vennala",
+    40,
+    null
+  ],
+  [
+    "Ice Cream",
+    "Pista",
+    40,
+    null
+  ],
+  [
+    "Ice Cream",
+    "Strawberry",
+    40,
+    null
+  ],
+  [
+    "Ice Cream",
+    "Butterscotch",
+    50,
+    null
+  ],
+  [
+    "Ice Cream",
+    "Chocolate",
+    50,
+    null
+  ],
+  [
+    "French Fries",
+    "Salted Fries",
+    59,
+    99
+  ],
+  [
+    "French Fries",
+    "Peri Peri Fries",
+    69,
+    119
+  ],
+  [
+    "Loaded Fries",
+    "Crispy Chicken Loaded Fries",
+    199,
+    null
+  ],
+  [
+    "Loaded Fries",
+    "Tandoori Chicken Loaded Fries",
+    199,
+    null
+  ],
+  [
+    "Cheese Shots",
+    "Potato Cheese Shots (5pcs)",
+    69,
+    null
+  ],
+  [
+    "Cheese Shots",
+    "Potato Cheese Shots (10pcs)",
+    119,
+    null
+  ],
+  [
+    "Cheese Shots",
+    "Chicken Cheese Shots (5pcs)",
+    79,
+    null
+  ],
+  [
+    "Cheese Shots",
+    "Chicken Cheese Shots (10pcs)",
+    139,
+    null
+  ],
+  [
+    "Nuggets",
+    "Chicken Nuggets (3pcs)",
+    59,
+    null
+  ],
+  [
+    "Nuggets",
+    "Chicken Nuggets (6pcs)",
+    89,
+    null
+  ],
+  [
+    "Nuggets",
+    "Chicken Nuggets (9pcs)",
+    119,
+    null
+  ],
+  [
+    "Nuggets",
+    "Veg Nuggets (3pcs)",
+    49,
+    null
+  ],
+  [
+    "Nuggets",
+    "Veg Nuggets (6pcs)",
+    79,
+    null
+  ],
+  [
+    "Nuggets",
+    "Veg Nuggets (9pcs)",
+    109,
+    null
+  ],
+  [
+    "Boneless",
+    "Chicken Popcorn",
+    99,
+    149
+  ],
+  [
+    "Boneless",
+    "Chicken Strips",
+    79,
+    159
+  ],
+  [
+    "Fried Chicken",
+    "Leg Pieces (2 pcs)",
+    119,
+    null
+  ],
+  [
+    "Fried Chicken",
+    "Wings (2 pcs)",
+    99,
+    null
+  ],
+  [
+    "Momos Steam",
+    "Veg Momos (3pcs)",
+    49,
+    null
+  ],
+  [
+    "Momos Steam",
+    "Veg Momos (6pcs)",
+    79,
+    null
+  ],
+  [
+    "Momos Steam",
+    "Veg Momos (9pcs)",
+    109,
+    null
+  ],
+  [
+    "Momos Steam",
+    "Corn Momos (3pcs)",
+    49,
+    null
+  ],
+  [
+    "Momos Steam",
+    "Corn Momos (6pcs)",
+    79,
+    null
+  ],
+  [
+    "Momos Steam",
+    "Corn Momos (9pcs)",
+    109,
+    null
+  ],
+  [
+    "Momos Steam",
+    "Paneer Momos (3pcs)",
+    59,
+    null
+  ],
+  [
+    "Momos Steam",
+    "Paneer Momos (6pcs)",
+    89,
+    null
+  ],
+  [
+    "Momos Steam",
+    "Paneer Momos (9pcs)",
+    119,
+    null
+  ],
+  [
+    "Momos Steam",
+    "Chicken Momos (3pcs)",
+    59,
+    null
+  ],
+  [
+    "Momos Steam",
+    "Chicken Momos (6pcs)",
+    89,
+    null
+  ],
+  [
+    "Momos Steam",
+    "Chicken Momos (9pcs)",
+    119,
+    null
+  ],
+  [
+    "Momos Fried",
+    "Veg Momos (3pcs)",
+    59,
+    null
+  ],
+  [
+    "Momos Fried",
+    "Veg Momos (6pcs)",
+    89,
+    null
+  ],
+  [
+    "Momos Fried",
+    "Veg Momos (9pcs)",
+    119,
+    null
+  ],
+  [
+    "Momos Fried",
+    "Corn Momos (3pcs)",
+    59,
+    null
+  ],
+  [
+    "Momos Fried",
+    "Corn Momos (6pcs)",
+    89,
+    null
+  ],
+  [
+    "Momos Fried",
+    "Corn Momos (9pcs)",
+    119,
+    null
+  ],
+  [
+    "Momos Fried",
+    "Paneer Momos (3pcs)",
+    69,
+    null
+  ],
+  [
+    "Momos Fried",
+    "Paneer Momos (6pcs)",
+    99,
+    null
+  ],
+  [
+    "Momos Fried",
+    "Paneer Momos (9pcs)",
+    129,
+    null
+  ],
+  [
+    "Momos Fried",
+    "Chicken Momos (3pcs)",
+    69,
+    null
+  ],
+  [
+    "Momos Fried",
+    "Chicken Momos (6pcs)",
+    99,
+    null
+  ],
+  [
+    "Momos Fried",
+    "Chicken Momos (9pcs)",
+    129,
+    null
+  ],
+  [
+    "Pizzas",
+    "Veg Pizza",
+    149,
+    199
+  ],
+  [
+    "Pizzas",
+    "Sweet Corn Pizza",
+    149,
+    199
+  ],
+  [
+    "Pizzas",
+    "Baby Corn Pizza",
+    149,
+    199
+  ],
+  [
+    "Pizzas",
+    "Paneer Pizza",
+    179,
+    229
+  ],
+  [
+    "Pizzas",
+    "Cheesy Pizza",
+    179,
+    229
+  ],
+  [
+    "Pizzas",
+    "Chicken Crispy Pizza",
+    179,
+    229
+  ],
+  [
+    "Pizzas",
+    "Chicken Peri Peri Pizza",
+    179,
+    229
+  ],
+  [
+    "Pizzas",
+    "Extra Cheese",
+    29,
+    null
+  ],
+  [
+    "Burgers",
+    "Veg Patty Burger",
+    79,
+    null
+  ],
+  [
+    "Burgers",
+    "Chicken Patty Burger",
+    89,
+    null
+  ],
+  [
+    "Burgers",
+    "Crispy Chicken Burger",
+    119,
+    null
+  ],
+  [
+    "Burgers",
+    "Double Chicken Patty Burger",
+    159,
+    null
+  ],
+  [
+    "Burgers",
+    "Extra Cheese",
+    29,
+    null
+  ],
+  [
+    "Rolls",
+    "Chicken Shawarma Roll",
+    99,
+    null
+  ],
+  [
+    "Rolls",
+    "Spcl Chicken Shawarma Roll",
+    129,
+    null
+  ],
+  [
+    "Rolls",
+    "Chicken Crispy Roll",
+    99,
+    null
+  ],
+  [
+    "Sandwich",
+    "Veg Sandwich",
+    79,
+    null
+  ],
+  [
+    "Sandwich",
+    "Paneer Sandwich",
+    99,
+    null
+  ],
+  [
+    "Sandwich",
+    "Chicken Sandwich",
+    119,
+    null
+  ],
+  [
+    "Sandwich",
+    "Extra Cheese",
+    29,
+    null
+  ],
+  [
+    "Combo Offers",
+    "Chicken Burger + Fries + Mint",
+    209,
+    null
+  ],
+  [
+    "Combo Offers",
+    "Chicken Pizza + Fries + Mint",
+    209,
+    null
+  ],
+  [
+    "Combo Offers",
+    "Chicken Sandwich + Fries + Mint",
+    209,
+    null
+  ]
+]
