@@ -1,11 +1,9 @@
-// Rename this file to firebase-config.js and paste your Firebase web app config.
-// Then add <script src="firebase-config.js"></script> BEFORE the module script in index.html,
-// and change `const firebaseConfig = window.CAFE_CORNER_FIREBASE || null;` to use the object below.
 window.CAFE_CORNER_FIREBASE = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT.appspot.com",
-  messagingSenderId: "YOUR_SENDER_ID",
-  appId: "YOUR_APP_ID"
-};
+  apiKey: "AIzaSyD6iFjyYvhFVkX_AeFf3hArU9-yhWmKFYY",
+  authDomain: "ccorner-1e227.firebaseapp.com",
+  projectId: "ccorner-1e227",
+  storageBucket: "ccorner-1e227.firebasestorage.app",
+  messagingSenderId: "171036597504",
+  appId: "1:171036597504:web:f1509a21934427735927e5",
+  measurementId: "G-6XNMMLXQRX"
+}; 
